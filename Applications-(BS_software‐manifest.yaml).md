@@ -1,0 +1,1 @@
+Alphabetical list of all the applications that BS_software-manifest.yaml supports.
