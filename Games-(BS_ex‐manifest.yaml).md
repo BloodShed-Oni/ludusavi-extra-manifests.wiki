@@ -1,4 +1,4 @@
-Alpebetical list of all the games that BS_ex-manifest.yaml supports.
+Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 
 
 ***
