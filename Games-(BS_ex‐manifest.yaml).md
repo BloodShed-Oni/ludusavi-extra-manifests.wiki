@@ -9,6 +9,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Isekai Janken Hero
 * Jak and Daxter: The Precursor Legacy (OpenGOAL)
 * Mad Island
+* One Military Camp
 * OpenLoco
 * Super Mario 64 Plus
 * Sweet Transit
