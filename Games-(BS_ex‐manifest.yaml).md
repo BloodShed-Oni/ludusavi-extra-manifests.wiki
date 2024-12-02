@@ -13,6 +13,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * OpenLoco
 * Super Mario 64 Plus
 * Sweet Transit
+* Tumblebugs
 * Warhammer 40,000: Freeblade
 * Wedding Witch
 * Zompiercer
