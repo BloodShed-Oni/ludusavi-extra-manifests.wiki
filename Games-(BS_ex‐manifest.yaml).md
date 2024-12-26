@@ -2,16 +2,17 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 
 
 ***
-* Daggerfall Unity
+* [Daggerfall Unity](https://www.dfworkshop.net/)
 * Death Must Die
-* DevilutionX - Diablo 1 port
+* [DevilutionX - Diablo 1 port](https://github.com/diasurgical/devilutionx)
 * Hugo Troll Race
 * Isekai Janken Hero
-* Jak and Daxter: The Precursor Legacy (OpenGOAL)
+* [Jak and Daxter: The Precursor Legacy (OpenGOAL)](https://opengoal.dev/)
 * Mad Island
+* [Need For Speed II SE (wrapper)](https://github.com/zaps166/NFSIISE)
 * One Military Camp
-* OpenLoco
-* Super Mario 64 Plus
+* [OpenLoco](https://openloco.io/)
+* [Super Mario 64 Plus](https://github.com/MorsGames/sm64plus/)
 * Sweet Transit
 * Tumblebugs
 * Warhammer 40,000: Freeblade
