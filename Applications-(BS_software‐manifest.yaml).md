@@ -3,8 +3,8 @@ Alphabetical list of all the applications that BS_software-manifest.yaml support
 
 ***
 * Logitech Gaming Software
-* Ludusavi
-* OBS Studio
-* OrcaSlicer
-* TrenchBroom
-* XnView MP
+* [Ludusavi](https://github.com/mtkennerly/ludusavi)
+* [OBS Studio](https://obsproject.com/)
+* [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer)
+* [TrenchBroom](https://trenchbroom.github.io/)
+* [XnView MP](https://www.xnview.com/en/xnviewmp/)
