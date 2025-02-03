@@ -2,6 +2,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 
 
 ***
+* Amarillo's Butt Slapper
 * [Daggerfall Unity](https://www.dfworkshop.net/)
 * Death Must Die
 * [DevilutionX - Diablo 1 port](https://github.com/diasurgical/devilutionx)
