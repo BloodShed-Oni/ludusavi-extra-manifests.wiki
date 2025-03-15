@@ -13,6 +13,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [Need For Speed II SE (wrapper)](https://github.com/zaps166/NFSIISE)
 * One Military Camp
 * [OpenLoco](https://openloco.io/)
+* Romancelvania
 * [Super Mario 64 Plus](https://github.com/MorsGames/sm64plus/)
 * Super Video Golf
 * Sweet Transit
