@@ -14,6 +14,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * One Military Camp
 * [OpenLoco](https://openloco.io/)
 * Romancelvania
+* Sapphire Safari
 * [Super Mario 64 Plus](https://github.com/MorsGames/sm64plus/)
 * Super Video Golf
 * Sweet Transit
