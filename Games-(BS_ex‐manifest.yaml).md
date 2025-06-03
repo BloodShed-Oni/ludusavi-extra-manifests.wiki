@@ -7,8 +7,10 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Asterix & Obelix: Heroes
 * [Daggerfall Unity](https://www.dfworkshop.net/)
 * Death Must Die
+* Desktop Survivors 98
 * [DevilutionX - Diablo 1 port](https://github.com/diasurgical/devilutionx)
 * DOSMan: Space Aliens in Space!
+* Hocus Pocus
 * Hugo Troll Race
 * Isekai Janken Hero
 * [Jak and Daxter: The Precursor Legacy (OpenGOAL)](https://opengoal.dev/)
