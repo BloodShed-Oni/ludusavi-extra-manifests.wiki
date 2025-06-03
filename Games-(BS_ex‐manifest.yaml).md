@@ -6,6 +6,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Anomalous Coffee Machine
 * Asterix & Obelix: Heroes
 * [Daggerfall Unity](https://www.dfworkshop.net/)
+* Dark Arena
 * Death Must Die
 * Desktop Survivors 98
 * [DevilutionX - Diablo 1 port](https://github.com/diasurgical/devilutionx)
