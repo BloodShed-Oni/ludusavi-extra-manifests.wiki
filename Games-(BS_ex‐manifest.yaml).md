@@ -21,6 +21,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [OpenLoco](https://openloco.io/)
 * Romancelvania
 * Sapphire Safari
+* Star Wars: Tie Fighter ([DREAMM](https://dreamm.aarongiles.com/))
 * [Super Mario 64 Plus](https://github.com/MorsGames/sm64plus/)
 * Super Video Golf
 * Sweet Transit
