@@ -19,6 +19,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [Need For Speed II SE (wrapper)](https://github.com/zaps166/NFSIISE)
 * One Military Camp
 * [OpenLoco](https://openloco.io/)
+* Outlaws + A Handful of Missions ([DREAMM](https://dreamm.aarongiles.com/))
 * Romancelvania
 * Sapphire Safari
 * Star Wars: TIE Fighter ([DREAMM](https://dreamm.aarongiles.com/))
