@@ -20,6 +20,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * One Military Camp
 * [OpenLoco](https://openloco.io/)
 * Outlaws + A Handful of Missions ([DREAMM](https://dreamm.aarongiles.com/))
+* [Pingus](https://pingus.seul.org/)
 * Romancelvania
 * Sapphire Safari
 * Star Wars: TIE Fighter ([DREAMM](https://dreamm.aarongiles.com/))
