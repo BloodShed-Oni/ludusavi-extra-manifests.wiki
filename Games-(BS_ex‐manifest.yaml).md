@@ -11,7 +11,10 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Death Must Die
 * Desktop Survivors 98
 * [DevilutionX - Diablo 1 port](https://github.com/diasurgical/devilutionx)
+* Doom RPG ([Mobile](https://www.doomworld.com/vb/thread/129997))
+* Doom II RPG ([Mobile](https://www.doomworld.com/forum/topic/135602-doom-ii-rpg-port-reverse-engineering-version-01-source-code-release/))
 * DOSMan: Space Aliens in Space!
+* Dungeon Keeper ([KeeperFX](https://keeperfx.net/))
 * Hocus Pocus
 * Hugo Troll Race
 * Isekai Janken Hero
@@ -29,6 +32,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Super Video Golf
 * Sweet Transit
 * Tumblebugs
+* [WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)
 * Warhammer 40,000: Freeblade
 * Wedding Witch
 * Zompiercer
