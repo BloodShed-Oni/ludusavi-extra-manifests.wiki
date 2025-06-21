@@ -17,6 +17,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Dungeon Keeper ([KeeperFX](https://keeperfx.net/))
 * Hocus Pocus
 * Hugo Troll Race
+* IGT Slots Paradise Garden
 * Isekai Janken Hero
 * [Jak and Daxter: The Precursor Legacy (OpenGOAL)](https://opengoal.dev/)
 * Mad Island
