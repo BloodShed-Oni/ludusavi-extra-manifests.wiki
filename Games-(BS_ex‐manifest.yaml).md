@@ -20,6 +20,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Hugo Troll Race
 * IGT Slots Paradise Garden
 * [ITGmania](https://www.itgmania.com/)
+* It's Only Money
 * Isekai Janken Hero
 * [Jak and Daxter: The Precursor Legacy (OpenGOAL)](https://opengoal.dev/)
 * Mad Island
