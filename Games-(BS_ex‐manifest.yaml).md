@@ -36,6 +36,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [Super Mario 64 Plus](https://github.com/MorsGames/sm64plus/)
 * Super Video Golf
 * Sweet Transit
+* Tamer Vale
 * Tumblebugs
 * [WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)
 * Warhammer 40,000: Freeblade
