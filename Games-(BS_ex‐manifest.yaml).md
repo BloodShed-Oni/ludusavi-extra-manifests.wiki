@@ -25,6 +25,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [Jak and Daxter: The Precursor Legacy (OpenGOAL)](https://opengoal.dev/)
 * Mad Island
 * [Need For Speed II SE (wrapper)](https://github.com/zaps166/NFSIISE)
+* Non-Stop Raiders
 * One Military Camp
 * [OpenLoco](https://openloco.io/)
 * Outlaws + A Handful of Missions ([DREAMM](https://dreamm.aarongiles.com/))
