@@ -16,6 +16,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * DOSMan: Space Aliens in Space!
 * Dungeon Keeper ([KeeperFX](https://keeperfx.net/))
 * Dwelvers
+* Ghost Master: Resurrection
 * Hocus Pocus
 * Hugo Troll Race
 * IGT Slots Paradise Garden
