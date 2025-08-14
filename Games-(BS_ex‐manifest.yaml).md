@@ -18,6 +18,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Dwelvers
 * Ghost Master: Resurrection
 * Hocus Pocus
+* HOLE
 * Hugo Troll Race
 * IGT Slots Paradise Garden
 * [ITGmania](https://www.itgmania.com/)
