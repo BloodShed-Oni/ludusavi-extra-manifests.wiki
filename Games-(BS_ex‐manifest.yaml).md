@@ -26,6 +26,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Isekai Janken Hero
 * [Jak and Daxter: The Precursor Legacy (OpenGOAL)](https://opengoal.dev/)
 * Mad Island
+* My Little Life
 * [Need For Speed II SE (wrapper)](https://github.com/zaps166/NFSIISE)
 * Non-Stop Raiders
 * One Military Camp
