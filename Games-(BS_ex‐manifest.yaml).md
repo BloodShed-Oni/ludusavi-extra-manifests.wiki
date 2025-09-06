@@ -35,6 +35,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Outlaws + A Handful of Missions ([DREAMM](https://dreamm.aarongiles.com/))
 * [Pingus](https://pingus.seul.org/)
 * Romancelvania
+* Rhythm Fighter
 * Sapphire Safari
 * Slam Tilt Pinball
 * Star Wars: TIE Fighter ([DREAMM](https://dreamm.aarongiles.com/))
