@@ -34,6 +34,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [OpenLoco](https://openloco.io/)
 * Outlaws + A Handful of Missions ([DREAMM](https://dreamm.aarongiles.com/))
 * [Pingus](https://pingus.seul.org/)
+* Riding to Bounce City
 * Romancelvania
 * Rhythm Fighter
 * Sapphire Safari
