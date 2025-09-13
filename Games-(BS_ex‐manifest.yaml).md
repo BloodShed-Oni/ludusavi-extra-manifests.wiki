@@ -39,6 +39,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Rhythm Fighter
 * Sapphire Safari
 * Slam Tilt Pinball
+* Snow Bros. Wonderland
 * Star Wars: TIE Fighter ([DREAMM](https://dreamm.aarongiles.com/))
 * Stick It to the Stickman
 * [Super Mario 64 Plus](https://github.com/MorsGames/sm64plus/)
