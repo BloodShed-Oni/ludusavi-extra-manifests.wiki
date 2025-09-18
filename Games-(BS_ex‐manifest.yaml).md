@@ -6,6 +6,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Amarillo's Butt Slapper
 * Anomalous Coffee Machine
 * Asterix & Obelix: Heroes
+* Badlands Crew
 * [Daggerfall Unity](https://www.dfworkshop.net/)
 * Dark Arena
 * Death Must Die
