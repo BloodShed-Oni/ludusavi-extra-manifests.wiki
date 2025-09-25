@@ -29,6 +29,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Lewd Gym
 * Mad Island
 * Metal Thunder
+* Mineral Defense
 * My Little Life
 * [Need For Speed II SE (wrapper)](https://github.com/zaps166/NFSIISE)
 * Non-Stop Raiders
