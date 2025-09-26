@@ -2,6 +2,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 
 
 ***
+* 1 Million Zombies
 * AColony
 * Amarillo's Butt Slapper
 * Anomalous Coffee Machine
