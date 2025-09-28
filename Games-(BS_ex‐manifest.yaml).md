@@ -40,6 +40,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Platypus Reclayed
 * [Pingus](https://pingus.seul.org/)
 * Riding to Bounce City
+* Rise of Gun
 * Romancelvania
 * Rhythm Fighter
 * Sapphire Safari
