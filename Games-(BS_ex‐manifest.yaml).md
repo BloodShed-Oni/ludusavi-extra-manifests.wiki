@@ -39,6 +39,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Outlaws + A Handful of Missions ([DREAMM](https://dreamm.aarongiles.com/))
 * Platypus Reclayed
 * [Pingus](https://pingus.seul.org/)
+* Relentless Frontier
 * Riding to Bounce City
 * Rise of Gun
 * Romancelvania
