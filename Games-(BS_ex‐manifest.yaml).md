@@ -11,6 +11,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [Daggerfall Unity](https://www.dfworkshop.net/)
 * Dark Arena
 * Death Must Die
+* Desktop Defender
 * Desktop Survivors 98
 * [DevilutionX - Diablo 1 port](https://github.com/diasurgical/devilutionx)
 * Doom RPG ([Mobile](https://www.doomworld.com/vb/thread/129997))
