@@ -8,6 +8,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Anomalous Coffee Machine
 * Asterix & Obelix: Heroes
 * Badlands Crew
+* Bits & Bops
 * [Daggerfall Unity](https://www.dfworkshop.net/)
 * Dark Arena
 * Death Must Die
@@ -51,7 +52,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Slam Tilt Pinball
 * Snow Bros. Wonderland
 * Star Wars: TIE Fighter ([DREAMM](https://dreamm.aarongiles.com/))
-* Stick It to the Stickman
+* Stick It to the Stickman (Now in the official manifest)
 * [Super Mario 64 Plus](https://github.com/MorsGames/sm64plus/)
 * Super Video Golf
 * Sweet Transit
