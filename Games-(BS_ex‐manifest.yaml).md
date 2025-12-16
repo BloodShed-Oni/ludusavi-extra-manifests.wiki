@@ -6,6 +6,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * AColony
 * Amarillo's Butt Slapper
 * Anomalous Coffee Machine
+* Anomalous Coffee Machine 2
 * Asterix & Obelix: Heroes
 * Badlands Crew
 * Bits & Bops
