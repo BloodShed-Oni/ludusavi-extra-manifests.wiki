@@ -23,6 +23,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [Dr. Mario 64](https://github.com/theboy181/drmario64_recomp_plus)
 * Dungeon Keeper ([KeeperFX](https://keeperfx.net/))
 * Dwelvers
+* Folklands
 * Ghost Master: Resurrection
 * Gunhouse
 * Hocus Pocus
