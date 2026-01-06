@@ -55,6 +55,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Sapphire Safari
 * Skarab
 * Slam Tilt Pinball
+* Smutty Scrolls
 * Snow Bros. Wonderland
 * Star Wars: TIE Fighter ([DREAMM](https://dreamm.aarongiles.com/))
 * ~~Stick It to the Stickman~~ (Now in the official manifest)
