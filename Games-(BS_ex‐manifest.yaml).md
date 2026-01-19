@@ -68,4 +68,5 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Warhammer 40,000: Freeblade
 * Wedding Witch
 * Wolfenstein RPG ([Mobile](https://www.doomworld.com/forum/topic/151475-wolfenstein-rpg-port-reverse-engineering-version-01-source-code-release/))
+* WW2 Rebuilder
 * Zompiercer
