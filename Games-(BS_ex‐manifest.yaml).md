@@ -9,7 +9,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Anomalous Coffee Machine 2
 * Asterix & Obelix: Heroes
 * Badlands Crew
-* Banjo-Kazooie ([Banjo: Recompiled](Banjo: Recompiled))
+* Banjo-Kazooie ([Banjo: Recompiled](https://github.com/BanjoRecomp/BanjoRecomp))
 * Bits & Bops
 * [Daggerfall Unity](https://www.dfworkshop.net/)
 * Dark Arena
