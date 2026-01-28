@@ -24,6 +24,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Dungeon Keeper ([KeeperFX](https://keeperfx.net/))
 * Dwelvers
 * Entropy Survivors
+* [Epilogue Playback](https://www.epilogue.co/downloads)
 * Folklands
 * Ghost Master: Resurrection
 * Gunhouse
