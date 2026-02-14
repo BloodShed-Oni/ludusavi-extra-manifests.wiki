@@ -18,6 +18,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Desktop Defender
 * Desktop Survivors 98
 * [DevilutionX - Diablo 1 port](https://github.com/diasurgical/devilutionx)
+* Dino Crisis
 * Doom RPG ([Mobile](https://www.doomworld.com/vb/thread/129997))
 * Doom II RPG ([Mobile](https://www.doomworld.com/forum/topic/135602-doom-ii-rpg-port-reverse-engineering-version-01-source-code-release/))
 * DOSMan: Space Aliens in Space!
