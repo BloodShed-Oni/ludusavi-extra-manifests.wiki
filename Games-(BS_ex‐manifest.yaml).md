@@ -27,6 +27,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Dwelvers
 * Entropy Survivors
 * [Epilogue Playback](https://www.epilogue.co/downloads)
+* Eufloria Classic
 * Folklands
 * Ghost Master: Resurrection
 * Gunhouse
