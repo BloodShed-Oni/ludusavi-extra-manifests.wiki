@@ -42,6 +42,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Lewd Gym
 * Mad Island
 * Metal Thunder
+* Milling Machine Simulator
 * Mineral Defense
 * Mini Settlers
 * My Little Life
