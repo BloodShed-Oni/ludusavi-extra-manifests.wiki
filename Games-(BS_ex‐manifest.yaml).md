@@ -72,6 +72,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Sweet Transit
 * Tamer Vale
 * Tumblebugs
+* Typing Land
 * [WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)
 * Warhammer 40,000: Freeblade
 * Wedding Witch
