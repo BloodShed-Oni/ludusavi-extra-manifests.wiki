@@ -41,6 +41,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * It's Only Money
 * Isekai Janken Hero
 * [Jak and Daxter: The Precursor Legacy (OpenGOAL)](https://opengoal.dev/)
+* Kajun-chan's Lucid Room
 * Lewd Gym
 * Mad Island
 * Metal Thunder
