@@ -24,6 +24,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Doom RPG ([Mobile](https://www.doomworld.com/vb/thread/129997))
 * Doom II RPG ([Mobile](https://www.doomworld.com/forum/topic/135602-doom-ii-rpg-port-reverse-engineering-version-01-source-code-release/))
 * DOSMan: Space Aliens in Space!
+* D.O.T. Defence
 * [Dr. Mario 64](https://github.com/theboy181/drmario64_recomp_plus)
 * Dungeon Keeper ([KeeperFX](https://keeperfx.net/))
 * Dwelvers
