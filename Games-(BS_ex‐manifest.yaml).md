@@ -76,6 +76,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Tamer Vale
 * Tumblebugs
 * Typing Land
+* Valley Peaks
 * [WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)
 * Warhammer 40,000: Freeblade
 * Wedding Witch
