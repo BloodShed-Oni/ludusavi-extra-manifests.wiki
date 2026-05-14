@@ -63,7 +63,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Rise of Gun
 * Romancelvania
 * Rhythm Fighter
-* Sapphire Safari
+* ~~Sapphire Safari~~ (Now in the official manifest)
 * Skarab
 * Slam Tilt Pinball
 * Smutty Scrolls
