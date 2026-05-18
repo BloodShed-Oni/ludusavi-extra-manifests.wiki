@@ -66,6 +66,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Rhythm Fighter
 * ~~Sapphire Safari~~ (Now in the official manifest)
 * Skarab
+* Skies above the Great War
 * Slam Tilt Pinball
 * Smutty Scrolls
 * Snow Bros. Wonderland
