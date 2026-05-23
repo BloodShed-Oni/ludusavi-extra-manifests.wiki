@@ -33,6 +33,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Eufloria Classic
 * Folklands
 * Ghost Master: Resurrection
+* Granvir
 * Gunhouse
 * Hocus Pocus
 * HOLE
