@@ -13,6 +13,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Badlands Crew
 * Bioweaver
 * Bits & Bops
+* Blossom: The Seed Of Life
 * [Daggerfall Unity](https://www.dfworkshop.net/)
 * Dark Arena
 * Death Must Die
@@ -71,6 +72,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Slam Tilt Pinball
 * Smutty Scrolls
 * Snow Bros. Wonderland
+* Spellbound Beauties
 * Star Wars: TIE Fighter ([DREAMM](https://dreamm.aarongiles.com/))
 * ~~Stick It to the Stickman~~ (Now in the official manifest)
 * [Super Mario 64 Plus](https://github.com/MorsGames/sm64plus/)
