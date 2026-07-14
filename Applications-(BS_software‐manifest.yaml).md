@@ -6,7 +6,7 @@ Alphabetical list of all the applications that BS_software-manifest.yaml support
 * [Ludusavi](https://github.com/mtkennerly/ludusavi)
 * [OBS Studio](https://obsproject.com/)
 * [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer)
-* [Sunshine] (https://app.lizardbyte.dev/Sunshine/)
+* [Sunshine](https://app.lizardbyte.dev/Sunshine/)
 * [TrayToolbar](https://github.com/brondavies/TrayToolbar)
 * [TrenchBroom](https://trenchbroom.github.io/)
 * [XnView MP](https://www.xnview.com/en/xnviewmp/)
