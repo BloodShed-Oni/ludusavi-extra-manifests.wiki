@@ -16,7 +16,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Blossom: The Seed Of Life
 * [Daggerfall Unity](https://www.dfworkshop.net/)
 * Dark Arena
-* Death Must Die
+* ~~Death Must Die~~ (Now in the official manifest)
 * Demonic Mahjong
 * Desktop Defender
 * Desktop Survivors 98
@@ -40,9 +40,9 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * HOLE
 * Hugo Troll Race
 * IGT Slots Paradise Garden
-* [ITGmania](https://www.itgmania.com/)
-* It's Only Money
 * Isekai Janken Hero
+* It's Only Money
+* [ITGmania](https://www.itgmania.com/)
 * [Jak and Daxter: The Precursor Legacy (OpenGOAL)](https://opengoal.dev/)
 * Kajun-chan's Lucid Room
 * Lewd Gym
@@ -59,13 +59,13 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Outlaws + A Handful of Missions ([DREAMM](https://dreamm.aarongiles.com/))
 * Outlive 25
 * Pesticide Not Required
-* Platypus Reclayed
 * [Pingus](https://pingus.seul.org/)
+* Platypus Reclayed
 * Relentless Frontier
+* Rhythm Fighter
 * Riding to Bounce City
 * Rise of Gun
 * Romancelvania
-* Rhythm Fighter
 * ~~Sapphire Safari~~ (Now in the official manifest)
 * Skarab
 * Skies above the Great War
@@ -82,9 +82,9 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Tumblebugs
 * Typing Land
 * Valley Peaks
-* [WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)
 * Warhammer 40,000: Freeblade
 * Wedding Witch
+* [WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)
 * Wolfenstein RPG ([Mobile](https://www.doomworld.com/forum/topic/151475-wolfenstein-rpg-port-reverse-engineering-version-01-source-code-release/))
 * WW2 Rebuilder
 * Zompiercer
