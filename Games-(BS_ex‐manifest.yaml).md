@@ -40,6 +40,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * HOLE
 * Hugo Troll Race
 * IGT Slots Paradise Garden
+* Interdimensional Vending Machine
 * Isekai Janken Hero
 * It's Only Money
 * [ITGmania](https://www.itgmania.com/)
