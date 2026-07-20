@@ -27,6 +27,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * DOSMan: Space Aliens in Space!
 * D.O.T. Defence
 * [Dr. Mario 64](https://github.com/theboy181/drmario64_recomp_plus)
+* Dragon Dragon Fire Fire Deluxe
 * Dungeon Keeper ([KeeperFX](https://keeperfx.net/))
 * Dwelvers
 * Entropy Survivors
