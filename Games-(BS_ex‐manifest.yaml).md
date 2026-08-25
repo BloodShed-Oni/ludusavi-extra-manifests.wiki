@@ -88,6 +88,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * TerraTech Worlds
 * Tumblebugs
 * Typing Land
+* UMAMI
 * Valley Peaks
 * Warhammer 40,000: Freeblade
 * Wedding Witch
