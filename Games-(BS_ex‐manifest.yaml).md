@@ -36,6 +36,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [Epilogue Playback](https://www.epilogue.co/downloads)
 * Eufloria Classic
 * Folklands
+* [Frog (Superfrog)](https://almost-there-games.itch.io/frog)
 * Ghost Master: Resurrection
 * Granvir
 * Gunhouse
