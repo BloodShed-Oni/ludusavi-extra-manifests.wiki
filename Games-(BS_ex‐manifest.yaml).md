@@ -73,6 +73,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Riding to Bounce City
 * Rise of Gun
 * Romancelvania
+* [Ruff (Ruff 'n' Tumble)](https://almost-there-games.itch.io/ruff)
 * ~~Sapphire Safari~~ (Now in the official manifest)
 * Skarab
 * Skies above the Great War
