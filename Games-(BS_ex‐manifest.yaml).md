@@ -16,6 +16,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Bioweaver
 * Bits & Bops
 * Blossom: The Seed Of Life
+* Click and Conquer
 * [Daggerfall Unity](https://www.dfworkshop.net/)
 * Dark Arena
 * ~~Death Must Die~~ (Now in the official manifest)
