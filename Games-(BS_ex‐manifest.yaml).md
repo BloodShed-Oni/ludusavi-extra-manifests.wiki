@@ -60,6 +60,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Mini Settlers
 * My Little Life
 * [Need For Speed II SE (wrapper)](https://github.com/zaps166/NFSIISE)
+* [Nelumbo (Lotus 1-3)](https://almost-there-games.itch.io/nelumbo)
 * Non-Stop Raiders
 * One Military Camp
 * [OpenLoco](https://openloco.io/)
