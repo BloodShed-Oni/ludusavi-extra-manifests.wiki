@@ -13,6 +13,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Asterix & Obelix: Heroes
 * Atomcraft
 * Badlands Crew
+* [Golden Balloon (Diddy Kong Racing)](https://github.com/akratch/goldenballoon)
 * Bioweaver
 * Bits & Bops
 * Blossom: The Seed Of Life
