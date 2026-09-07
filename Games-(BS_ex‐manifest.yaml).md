@@ -72,7 +72,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Pesticide Not Required
 * [Pingus](https://pingus.seul.org/)
 * Platypus Reclayed
-* Reflex Unit : Strike Ops
+* Reflex Unit: Strike Ops
 * Relentless Frontier
 * Rhythm Fighter
 * Riding to Bounce City
