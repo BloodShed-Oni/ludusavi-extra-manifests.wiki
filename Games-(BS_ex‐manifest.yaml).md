@@ -39,6 +39,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Eufloria Classic
 * Folklands
 * [Frog (Superfrog)](https://almost-there-games.itch.io/frog)
+* [Gen1Recomp (Pokemon Gen 1+2)](https://github.com/bryanthaboi/gen1recomp) - (standard and portable mode supported)
 * Ghost Master: Resurrection
 * Granvir
 * Gunhouse
