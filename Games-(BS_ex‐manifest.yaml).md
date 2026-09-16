@@ -90,6 +90,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * ~~Stick It to the Stickman~~ (Now in the official manifest)
 * [Super Mario 64 Plus](https://github.com/MorsGames/sm64plus/)
 * Super Video Golf
+* Swan Song
 * Sweet Transit
 * Tamer Vale
 * TerraTech Worlds
