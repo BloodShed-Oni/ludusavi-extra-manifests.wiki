@@ -98,6 +98,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Typing Land
 * UMAMI
 * Valley Peaks
+* Warfare Legacy Collection
 * Warhammer 40,000: Freeblade
 * Wedding Witch
 * [WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)
