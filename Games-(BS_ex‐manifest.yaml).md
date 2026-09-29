@@ -55,6 +55,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Kajun-chan's Lucid Room
 * Lewd Gym
 * Mad Island
+* [Mech Commander 2 open source engine](https://github.com/alariq/mc2)
 * Mekkablood: Quarry Assault
 * Metal Thunder
 * Milling Machine Simulator
