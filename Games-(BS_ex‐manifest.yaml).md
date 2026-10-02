@@ -66,6 +66,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [Nelumbo (Lotus 1-3)](https://almost-there-games.itch.io/nelumbo)
 * Non-Stop Raiders
 * One Military Camp
+* Onigotchi
 * [OpenLoco](https://openloco.io/)
 * Outlaws + A Handful of Missions ([DREAMM](https://dreamm.aarongiles.com/))
 * Outlive 25
