@@ -33,6 +33,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [Dr. Mario 64](https://github.com/theboy181/drmario64_recomp_plus)
 * Dragon Dragon Fire Fire Deluxe
 * Dungeon Keeper ([KeeperFX](https://keeperfx.net/))
+* Dungeons & Degenerate Gamblers
 * Dwelvers
 * Entropy Survivors
 * [Epilogue Playback](https://www.epilogue.co/downloads)
