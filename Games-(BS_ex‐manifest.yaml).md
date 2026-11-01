@@ -62,6 +62,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Milling Machine Simulator
 * Mineral Defense
 * Mini Settlers
+* MISERY
 * My Little Life
 * [Naughty Bear: Gold Edition - Restuffed](https://goopie.xyz/#/library/restuff)
 * [Need For Speed II SE (wrapper)](https://github.com/zaps166/NFSIISE)
