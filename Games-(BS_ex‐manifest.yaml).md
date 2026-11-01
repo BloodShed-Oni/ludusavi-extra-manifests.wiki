@@ -63,6 +63,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Mineral Defense
 * Mini Settlers
 * My Little Life
+* [Naughty Bear Gold Edition: Restuffed](https://goopie.xyz/)
 * [Need For Speed II SE (wrapper)](https://github.com/zaps166/NFSIISE)
 * [Nelumbo (Lotus 1-3)](https://almost-there-games.itch.io/nelumbo)
 * Non-Stop Raiders
