@@ -100,7 +100,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Sweet Transit
 * Tamer Vale
 * TerraTech Worlds
-* Theme Hospital (CorsixTH)
+* [Theme Hospital (CorsixTH)](https://corsixth.com/)
 * Tumblebugs
 * Typing Land
 * UMAMI
