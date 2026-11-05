@@ -17,6 +17,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Bioweaver
 * Bits & Bops
 * Blossom: The Seed Of Life
+* Caravan Carnage: Fruity Road
 * Click and Conquer
 * [Daggerfall Unity](https://www.dfworkshop.net/)
 * Dark Arena
@@ -99,6 +100,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Sweet Transit
 * Tamer Vale
 * TerraTech Worlds
+* Theme Hospital (CorsixTH)
 * Tumblebugs
 * Typing Land
 * UMAMI
