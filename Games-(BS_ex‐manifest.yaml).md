@@ -69,6 +69,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [Need For Speed II SE (wrapper)](https://github.com/zaps166/NFSIISE)
 * [Nelumbo (Lotus 1-3)](https://almost-there-games.itch.io/nelumbo)
 * Non-Stop Raiders
+* Normal Golf Game
 * One Military Camp
 * Onigotchi
 * [OpenLoco](https://openloco.io/)
