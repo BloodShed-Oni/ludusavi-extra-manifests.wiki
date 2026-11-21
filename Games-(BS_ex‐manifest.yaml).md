@@ -17,6 +17,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Bioweaver
 * Bits & Bops
 * Blossom: The Seed Of Life
+* The Brewline
 * Caravan Carnage: Fruity Road
 * Click and Conquer
 * [Daggerfall Unity](https://www.dfworkshop.net/)
