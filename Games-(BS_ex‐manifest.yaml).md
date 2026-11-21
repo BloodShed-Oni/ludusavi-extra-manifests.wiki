@@ -13,7 +13,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Asterix & Obelix: Heroes
 * Atomcraft
 * Badlands Crew
-* [Golden Balloon (Diddy Kong Racing)](https://github.com/akratch/goldenballoon) - (standard and portable mode supported)
+* Beer Manufacture Simulator
 * Bioweaver
 * Bits & Bops
 * Blossom: The Seed Of Life
@@ -43,6 +43,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * [Frog (Superfrog)](https://almost-there-games.itch.io/frog)
 * [Gen1Recomp (Pokemon Gen 1+2)](https://github.com/bryanthaboi/gen1recomp) - (standard and portable mode supported)
 * Ghost Master: Resurrection
+* [Golden Balloon (Diddy Kong Racing)](https://github.com/akratch/goldenballoon) - (standard and portable mode supported)
 * Granvir
 * Gunhouse
 * Hocus Pocus
