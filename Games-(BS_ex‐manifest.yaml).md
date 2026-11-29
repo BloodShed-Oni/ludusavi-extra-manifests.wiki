@@ -110,6 +110,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * Valley Peaks
 * Warfare Legacy Collection
 * Warhammer 40,000: Freeblade
+* Warlords Under Siege
 * Wedding Witch
 * [WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)
 * Wolfenstein RPG ([Mobile](https://www.doomworld.com/forum/topic/151475-wolfenstein-rpg-port-reverse-engineering-version-01-source-code-release/))
