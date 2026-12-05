@@ -3,6 +3,7 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 
 ***
 * 1 Million Zombies
+* 80's OVERDRIVE
 * AColony
 * Action Ball
 * ADVANCED V.G. Saturn Tribute
