@@ -7,6 +7,8 @@ Alphabetical list of all the games that BS_ex-manifest.yaml supports.
 * AColony
 * Action Ball
 * ADVANCED V.G. Saturn Tribute
+* Aliens vs. Predator 2
+* Aliens vs. Predator 2: Primal Hunt
 * Amarillo's Butt Slapper
 * Anomalous Coffee Machine
 * Anomalous Coffee Machine 2
